@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Experiencia web moderna con glassmorphism, profundidad visual y scroll parallax.">
+  <meta property="og:title" content="NOVA — Experiencia digital">
+  <meta property="og:description" content="Una landing tecnológica, premium e interactiva.">
+  <title>NOVA — Experiencia digital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span><span class="orb orb-b"></span>
+    <span class="orb orb-c"></span><span class="grid"></span>
+  </div>
+
+  <header class="site-header" id="header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="logo" href="#inicio" aria-label="NOVA inicio">
+        <span class="logo-mark">N</span><span>NOVA</span>
+      </a>
+      <div class="nav-links">
+        <a href="#inicio" class="active">Inicio</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <a class="btn btn-primary nav-cta" href="#contacto">Empezar <span>↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu glass" id="mobile-menu">
+      <a href="#inicio">Inicio</a><a href="#caracteristicas">Características</a>
+      <a href="#showcase">Showcase</a><a href="#contacto">Contacto</a>
+      <a class="btn btn-primary" href="#contacto">Empezar ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-layer layer-bg" data-speed="0.10" aria-hidden="true"></div>
+      <div class="hero-layer layer-decor" data-speed="0.30" aria-hidden="true">
+        <span class="ring ring-one"></span><span class="ring ring-two"></span>
+        <span class="line line-one"></span><span class="line line-two"></span>
+      </div>
+      <div class="hero-content container" data-speed="0.50">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse-dot"></span> EL FUTURO, ENFOCADO</div>
+          <h1>Diseño que <span>se siente.</span></h1>
+          <p>Una experiencia digital construida para combinar claridad, profundidad y tecnología en una interfaz que invita a explorar.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#caracteristicas">Descubrir experiencia <span>→</span></a>
+            <a class="btn btn-glass btn-lg" href="#showcase">Ver showcase <span>◌</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>01</strong><span>Diseño<br>inmersivo</span></div>
+            <div><strong>02</strong><span>Interacción<br>fluida</span></div>
+            <div><strong>03</strong><span>Mobile<br>first</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual glass reveal" aria-label="Panel visual decorativo">
+          <div class="visual-top"><span>LIVE SYSTEM</span><span class="status">● ONLINE</span></div>
+          <div class="visual-core">
+            <div class="core-ring"></div><div class="core-ring ring-inner"></div>
+            <div class="core-logo">N</div>
+            <span class="orbit orbit-1"></span><span class="orbit orbit-2"></span>
+          </div>
+          <div class="visual-bottom">
+            <span>PERFORMANCE</span><strong>98.4%</strong>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#caracteristicas" aria-label="Desplazarse a características"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section features-section" id="caracteristicas">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">01 / CARACTERÍSTICAS</span>
+          <h2>Menos ruido.<br><span>Más intención.</span></h2>
+          <p>Cada elemento tiene una razón de existir: comunicar, guiar y crear una experiencia memorable.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card glass reveal" data-tilt>
+            <div class="card-icon">✦</div><span class="card-number">01</span>
+            <h3>Profundidad visual</h3><p>Capas, blur, luz y movimiento sutil crean una interfaz con dimensión sin sacrificar legibilidad.</p><span class="card-arrow">↗</span>
+          </article>
+          <article class="feature-card glass reveal" data-tilt>
+            <div class="card-icon">◈</div><span class="card-number">02</span>
+            <h3>Interacción natural</h3><p>Microinteracciones rápidas y feedback visual acompañan cada acción sin distraer del objetivo.</p><span class="card-arrow">↗</span>
+          </article>
+          <article class="feature-card glass reveal" data-tilt>
+            <div class="card-icon">ϟ</div><span class="card-number">03</span>
+            <h3>Rendimiento real</h3><p>Animaciones basadas en transform y observadores eficientes para mantener el movimiento fluido.</p><span class="card-arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase-section" id="showcase">
+      <div class="container showcase">
+        <div class="showcase-copy reveal">
+          <span class="section-kicker">02 / SHOWCASE</span>
+          <h2>Una interfaz<br><span>con presencia.</span></h2>
+          <p>El lenguaje visual combina superficies translúcidas, acentos luminosos y espacios amplios para que el contenido sea siempre protagonista.</p>
+          <div class="stat-row">
+            <div><strong>3×</strong><span>capas de<br>profundidad</span></div>
+            <div><strong>60</strong><span>fps objetivo<br>en animaciones</span></div>
+            <div><strong>100%</strong><span>responsive<br>por diseño</span></div>
+          </div>
+        </div>
+        <div class="showcase-window glass reveal">
+          <div class="window-bar"><i></i><i></i><i></i><span>NOVA / EXPERIENCE</span></div>
+          <div class="window-content">
+            <div class="mini-label">SYSTEM / 2026</div>
+            <div class="mini-chart"><span style="--h:35%"></span><span style="--h:54%"></span><span style="--h:42%"></span><span style="--h:73%"></span><span style="--h:62%"></span><span style="--h:91%"></span><span style="--h:78%"></span></div>
+            <div class="window-foot"><span>ACTIVE EXPERIENCE</span><b>+24.8%</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="contacto">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container cta-card glass reveal">
+        <span class="section-kicker">03 / SIGUIENTE PASO</span>
+        <h2>Haz que tu próxima<br><span>experiencia destaque.</span></h2>
+        <p>Una base sólida para convertir una idea en una presencia digital moderna, rápida y memorable.</p>
+        <a class="btn btn-primary btn-lg" href="mailto:hola@nova.example">Comenzar proyecto <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#inicio"><span class="logo-mark">N</span><span>NOVA</span></a>
+      <p>Diseñado para el presente. Preparado para lo que sigue.</p>
+      <div class="footer-links"><a href="#inicio">Inicio</a><a href="#caracteristicas">Características</a><a href="#showcase">Showcase</a></div>
+      <small>© 2026 NOVA. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
